@@ -1,89 +1,88 @@
 <div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2" width="100%"/>
+<br/>
 
-Akshat Singh
+AKSHAT SINGH
 
-Full Stack Developer · AI/ML Enthusiast · Researcher
+Software Developer · AI/ML Researcher
 
-Building intelligent applications and exploring the intersection of software engineering and artificial intelligence.
+Turning ideas into intelligent systems.
 
+<br/>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b894&height=1" width="65%"/>
 </div>
 
-⸻
+01 / About
 
-About Me
+I’m Akshat, a developer and AI/ML enthusiast interested in building intelligent, scalable, and meaningful technology.
 
-class Akshat:
-    name = "Akshat Singh"
-    location = "India 🇮🇳"
-    role = "Developer & AI/ML Researcher"
-    interests = [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Machine Learning",
+My interests lie at the intersection of software engineering, artificial intelligence, and computational research.
+
+class AkshatSingh:
+    location = "India"
+    focus = ["Software Engineering", "AI/ML", "Research"]
+    currently_exploring = [
         "Federated Learning",
-        "Research & Innovation"
+        "Generative AI",
+        "Reinforcement Learning"
     ]
-    motto = "Code. Build. Innovate."
+    philosophy = "Think. Build. Iterate."
 
-* Developing software and AI-powered solutions.
-* Exploring federated learning and computational neuroscience.
-* Interested in open-source contributions and research.
-* Always learning, experimenting, and building.
-
-Tech Stack
+02 / Technologies
 
 <div align="center">
-
-Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css" />
-
-Frameworks & Technologies
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,django,express,tensorflow,pytorch" />
-
-Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode,mongodb,postgres" />
+<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,django,express&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,docker,aws,linux,mongodb,postgres&theme=dark" />
 </div>
 
-⸻
+03 / Selected Projects
 
-Featured Projects
+01 — Federated Generative AI
 
-Project	Description	Technologies
-Federated Generative AI	Distributed GPT-2 training	Python, PyTorch, Flower
-Dopamine-Modulated RL	Computational neuroscience with reinforcement learning	Python, Q-Learning
-AI Career Advisor	AI-powered career guidance	Python, ML, GenAI
+Distributed GPT-2 training using federated learning.
 
-GitHub Statistics
+Python PyTorch Flower NLP
+
+02 — Dopamine-Modulated Reinforcement Learning
+
+Exploring computational neuroscience through dopamine-inspired learning mechanisms.
+
+Python Q-Learning Computational Neuroscience
+
+03 — AI Career Advisor
+
+An AI-powered career guidance and recommendation platform.
+
+Python Machine Learning Generative AI
+
+Explore all projects →
+
+04 / GitHub
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akshat-collab&show_icons=true&theme=transparent&hide_border=true&title_color=00b894&icon_color=00b894" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshat-collab&layout=compact&theme=transparent&hide_border=true&title_color=00b894" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshat-collab&bg_color=0d1117&color=00b894&line=00b894&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+</div>
+
+05 / Beyond Code
+
+* Exploring emerging AI research.
+* Building practical software solutions.
+* Experimenting with new technologies.
+* Contributing to the developer ecosystem.
+
 <br/>
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=akshat-collab&theme=transparent&hide_border=true&ring=00b894&fire=00b894&currStreakLabel=00b894" />
-</div>
-
-⸻
-
-Contribution Activity
-
 <div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akshat-collab&theme=github-compact&hide_border=true&area=true&color=00b894&line=00b894" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=00b894&height=1" width="65%"/>
+<br/>
 
-⸻
+LET’S BUILD SOMETHING MEANINGFUL.
 
-Let’s Connect
-
-<div align="center">
-
-LinkedIn · GitHub · Portfolio
+Portfolio   ·   LinkedIn   ·   GitHub
 
 <br/>
 
-Building today. Innovating tomorrow.
+Designed with simplicity. Driven by curiosity.
 
-<img src="https://komarev.com/ghpvc/?username=akshat-collab&style=flat-square&color=00b894" />
 </div>
