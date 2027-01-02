@@ -16,6 +16,9 @@ I'm a B.Tech student working where **AI, machine learning and software engineeri
 
 ### Projects
 
+**[AI Risk Manager](https://github.com/akshat-collab/AI_Risk_manager)**<br>
+Defensive fraud-risk scoring for merchants, with explanations and test-set metrics.
+
 **[BharatClimate-AI](https://github.com/akshat-collab/BharatClimate-AI)**<br>
 Climate analytics for India with forecasts, risk scores, alerts and an interactive map.
 
